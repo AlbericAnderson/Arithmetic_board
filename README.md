@@ -1,8 +1,8 @@
-# Arithmetic Drawer - ROS2 Project
+# Arithmetic Board Drawer - ROS2 Project
 
 ## Project Overview
 
-Arithmetic Drawer is a ROS2-based project that uses multiple turtles in turtlesim to draw arithmetic operations on the screen. The system demonstrates distributed computing using ROS2 actions and services, where different turtles collaborate to display mathematical expressions including numbers, operators, and results.
+Arithmetic Board Drawer is a ROS2-based project that uses multiple turtles in turtlesim to draw arithmetic operations on the screen. The system demonstrates distributed computing using ROS2 actions and services, where different turtles collaborate to display mathematical expressions including numbers, operators, and results.
 
 The project features:
 - **Three turtles** working in coordination
