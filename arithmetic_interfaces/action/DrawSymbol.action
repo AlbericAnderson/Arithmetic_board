@@ -1,0 +1,13 @@
+# Goal
+string type
+float64 size
+float64 start_x
+float64 start_y
+---
+# Result
+bool success
+string message
+---
+# Feedback
+float64 current_x
+float64 current_y

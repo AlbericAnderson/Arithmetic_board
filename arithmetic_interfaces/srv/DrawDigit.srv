@@ -1,0 +1,9 @@
+# Request: Draw a digit at specified location
+int8 digit
+float64 start_x
+float64 start_y
+string turtle_name
+---
+# Response
+bool success
+string message

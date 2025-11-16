@@ -1,0 +1,11 @@
+# Goal
+int8 digit
+float64 start_x
+float64 start_y
+string turtle_name
+---
+# Result
+bool success
+string message
+---
+# Feedback
